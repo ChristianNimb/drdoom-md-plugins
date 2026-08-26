@@ -12,6 +12,9 @@ const EFFECTS = {
   gold: 'create-a-luxury-gold-text-effect-online-594.html',
   thunder: 'create-lightning-text-effect-online-free-97.html',
   graffiti: 'create-a-graffiti-text-effect-on-the-wall-online-668.html',
+  birthday: 'beautiful-3d-foil-balloon-effects-for-holidays-and-birthday-803.html',
+  balloon: 'colorful-birthday-foil-balloon-text-effects-620.html',
+  cake: 'create-birthday-cards-by-3d-names-373.html',
 };
 
 const NAMES = Object.keys(EFFECTS);
@@ -187,3 +190,5 @@ for (const name of NAMES) {
     async (m, match) => run(m, name, (match?.[1] ?? '').trim()),
   );
 }
+
+
