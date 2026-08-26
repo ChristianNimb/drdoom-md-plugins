@@ -15,6 +15,9 @@ const EFFECTS = {
   birthday: 'beautiful-3d-foil-balloon-effects-for-holidays-and-birthday-803.html',
   balloon: 'colorful-birthday-foil-balloon-text-effects-620.html',
   cake: 'create-birthday-cards-by-3d-names-373.html',
+  mood1: 'write-text-on-wet-glass-online-589.html',
+  flag: 'nigeria-3d-flag-text-effect-online-free-753.html',
+  heart: 'text-heart-flashlight-188.html',
 };
 
 const NAMES = Object.keys(EFFECTS);
