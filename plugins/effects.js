@@ -1,19 +1,3 @@
-/**
- * effects — photo text effects for Nexus-MD.
- *
- * Install:  .install <raw url to this file>
- * Use:      .blood SHADOW      .effect gold NEXUS      .effects
- *
- * How it works: the provider is a normal web form, so this drives it the way a
- * browser would — fetch the page for its one-shot token, post the text back,
- * then poll until the render finishes. Three requests, no API key, no extra
- * dependencies beyond what the bot already ships.
- *
- * Every effect id below was verified against a live page. If one starts failing
- * with "that effect page has changed", the provider has renumbered or retired
- * it — search their site for the effect, take the number off the end of the
- * URL, and update the table.
- */
 
 const { command, logger } = nexus;
 
@@ -21,13 +5,6 @@ const SITE = 'https://en.ephoto360.com';
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
 
-/**
- * name → the effect page's slug.
- *
- * Only single-text-input effects belong here. Plenty of the provider's effects
- * want two lines or an uploaded photo, and those need a different request
- * shape — adding one here produces an image with the text silently missing.
- */
 const EFFECTS = {
   blood: 'write-blood-text-on-the-wall-264.html',
   neon: 'create-a-blackpink-neon-logo-text-effect-online-710.html',
@@ -39,15 +16,7 @@ const EFFECTS = {
 
 const NAMES = Object.keys(EFFECTS);
 
-/* ------------------------------- the plumbing ------------------------------ */
 
-/**
- * A tiny cookie jar.
- *
- * The token handed out by the page is tied to the session that fetched it, so
- * the same cookies have to ride along on all three requests. `fetch` keeps no
- * jar of its own, hence this.
- */
 function jar() {
   const store = new Map();
   return {
