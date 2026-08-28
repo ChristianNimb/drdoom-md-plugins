@@ -18,6 +18,7 @@ const EFFECTS = {
   mood1: 'write-text-on-wet-glass-online-589.html',
   flag: 'nigeria-3d-flag-text-effect-online-free-753.html',
   heart: 'text-heart-flashlight-188.html',
+  fireworks: 'vibrant-fireworks-text-effect-535.html',
 };
 
 const NAMES = Object.keys(EFFECTS);
