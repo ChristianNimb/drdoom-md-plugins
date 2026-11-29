@@ -1,5 +1,5 @@
 
-const { command, logger } = nexus;
+const { command, logger } = doom;
 
 const SITE = 'https://en.ephoto360.com';
 const UA =
